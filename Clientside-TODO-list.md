@@ -7,6 +7,7 @@
     - [x] Permission managment & auth
 - [ ] Add Content managment module
 - [x] Add animations
+- [ ] Improve menu item nesting presentation
 
 <br><br>
 <h3>Build</h3>
